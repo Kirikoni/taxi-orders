@@ -1,0 +1,6 @@
+/target/
+/out/
+taxi.log*
+.idea/
+*.iml
+.vscode/
